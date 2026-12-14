@@ -1,6 +1,6 @@
 # Hi, I'm Manuar Hosen Khan 👋
 
-**QA/QC & QHSE Documentation · EN 10204 3.1 Mill Test Certificates · Heat traceability**
+**QA/QC & QHSE Documentation · EN 10204 3.1 Mill Test Certificates · Heat traceability**  
 📍 Umm Al Quwain, United Arab Emirates
 
 I work in QA/QC documentation at a stainless steel welded and seamless pipe and tube manufacturer in the UAE. I prepare EN 10204 3.1 Mill Test Certificates for Quality Manager approval, compile heat-wise production and inspection report packs, and maintain the QA/QC registers that link raw-material certificates, heats, MTCs and dispatch.
