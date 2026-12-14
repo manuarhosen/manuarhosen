@@ -7,6 +7,11 @@ I work in QA/QC documentation at a stainless steel welded and seamless pipe and 
 
 Before that, 11+ years in logistics, export documentation and customer operations - including setting up an export documentation system from scratch.
 
+### 🧰 Projects
+- **[Pipe Weight & Hydro Test Calculator](https://github.com/manuarhosen/pipe-weight-hydro-calculator)** - weight per metre, total kg and Barlow test pressure · [live page](https://manuarhosen.github.io/pipe-weight-hydro-calculator/)
+- **[Heat Traceability Register](https://github.com/manuarhosen/heat-traceability-register)** - free Excel template: heat → certificate → MTC → dispatch, with lookup and dashboard
+- **[MTC Value Checker](https://github.com/manuarhosen/mtc-value-checker)** - Python check of certificate chemistry and mechanicals against your limits
+
 ### 🛠️ Tools I use
 Excel (registers, lookups, dashboards) · Python (automating QA/QC registers and report checks) · SAP Business One · AI tools for documentation
 
