@@ -14,7 +14,7 @@ I brought **11+ years in logistics, export documentation and customer operations
 | Project | A practical check you can try |
 | --- | --- |
 | [Pipe weight & hydro calculator](https://manuarhosen.github.io/pipe-weight-hydro-calculator/) · [Source](https://github.com/manuarhosen/pipe-weight-hydro-calculator) | Enter 60.3 mm OD, 3.91 mm wall and 7.93 g/cm³ density. Check the estimated mass of 5.493 kg/m, then change units. |
-| [Heat traceability register](https://github.com/manuarhosen/heat-traceability-register) | Look up DEMO-H002 in the five-sheet Excel workbook and trace its supplier certificate to the finished lot. |
+| [Heat traceability register](https://manuarhosen.github.io/heat-traceability-register/) · [Source](https://github.com/manuarhosen/heat-traceability-register) · [Excel file](https://github.com/manuarhosen/heat-traceability-register/releases/latest) | Look up DEMO-H002 in the five-sheet Excel workbook and trace its supplier certificate to the finished lot. |
 | [MTC value checker](https://github.com/manuarhosen/mtc-value-checker) | Run four demonstration heats against 11 example properties. Two pass and two fail. Try a missing value to see which field needs review. |
 
 <details>
@@ -26,7 +26,7 @@ I brought **11+ years in logistics, export documentation and customer operations
 ### Workbook and dashboard
 ![Register sample](https://raw.githubusercontent.com/manuarhosen/heat-traceability-register/main/screenshot.png)
 
-### Pipe calculations · original interface
+### Pipe calculations
 ![Pipe calculator example](https://raw.githubusercontent.com/manuarhosen/pipe-weight-hydro-calculator/main/screenshot.png)
 </details>
 
