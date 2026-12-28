@@ -1,31 +1,50 @@
-# Hi, I'm Manuar Hosen Khan 👋
+![Manuar Hosen Khan • Quality, traceability and automation](banner.png)
 
-**QA/QC & QHSE Documentation · EN 10204 3.1 Mill Test Certificates · Heat traceability**  
-📍 Umm Al Quwain, United Arab Emirates
+# Manuar Hosen Khan
 
-I work in QA/QC documentation at a stainless steel welded and seamless pipe and tube manufacturer in the UAE. I prepare EN 10204 3.1 Mill Test Certificates for Quality Manager approval, compile heat-wise production and inspection report packs, and maintain the QA/QC registers that link raw-material certificates, heats, MTCs and dispatch.
+**QA/QC documentation · QHSE · Stainless steel manufacturing**  
+Umm Al Quwain, UAE　/　[Portfolio](https://manuarhosen.com)　/　[LinkedIn](https://www.linkedin.com/in/manuarhosen)　/　[Email](mailto:contact@manuarhosen.com)
 
-Before that, 11+ years in logistics, export documentation and customer operations - including setting up an export documentation system from scratch.
+When a customer asks where a tube came from, I want the answer to be easy to verify. I trace the finished lot back through production and inspection records to the original heat and supplier certificate. I prepare EN 10204 3.1 Mill Test Certificates for Quality Manager approval.
 
-### 🧰 Projects
-- **[Pipe Weight & Hydro Test Calculator](https://github.com/manuarhosen/pipe-weight-hydro-calculator)** - weight per metre, total kg and Barlow test pressure · [live page](https://manuarhosen.github.io/pipe-weight-hydro-calculator/)
-- **[Heat Traceability Register](https://github.com/manuarhosen/heat-traceability-register)** - free Excel template: heat → certificate → MTC → dispatch, with lookup and dashboard
-- **[MTC Value Checker](https://github.com/manuarhosen/mtc-value-checker)** - Python check of certificate chemistry and mechanicals against your limits
+I brought **11+ years in logistics, export documentation and customer operations** into manufacturing, including experience setting up an export documentation system from scratch. Today I use Python, Excel, SAP Business One and AI-assisted development to check data and reduce repetitive document preparation.
 
-### 🛠️ Tools I use
-Excel (registers, lookups, dashboards) · Python (automating QA/QC registers and report checks) · SAP Business One · AI tools for documentation
+## Try my QA/QC tools
 
-### 📐 Standards I work with
-EN 10204 · ASTM A312 / A554 / A269 / A249 · ISO 45001 · API Q1
+| Project | A practical check you can try |
+| --- | --- |
+| [Pipe weight & hydro calculator](https://manuarhosen.github.io/pipe-weight-hydro-calculator/) · [Source](https://github.com/manuarhosen/pipe-weight-hydro-calculator) | Enter 60.3 mm OD, 3.91 mm wall and 7.93 g/cm³ density. Check the estimated mass of 5.493 kg/m, then change units. |
+| [Heat traceability register](https://github.com/manuarhosen/heat-traceability-register) | Look up DEMO-H002 in the five-sheet Excel workbook and trace its supplier certificate to the finished lot. |
+| [MTC value checker](https://github.com/manuarhosen/mtc-value-checker) | Run four demonstration heats against 11 example properties. Two pass and two fail. Try a missing value to see which field needs review. |
 
-### 🎓 Certifications
-- ISO 45001:2018 Lead Auditor training course (CQI-IRCA certified) - 2026
-- IOSH Managing Safely - 2026
-- HSI Adult First Aid, CPR & AED - 2026
-- API Q1 9th Ed. Practitioner · API Lead Auditing - 2023
-- In progress: NEBOSH IGC · ISO 9001 / ISO 14001
+<details>
+<summary>See sample screens from the three projects</summary>
 
-### 🌐 Find me
-[manuarhosen.com](https://manuarhosen.com) · [LinkedIn](https://www.linkedin.com/in/manuarhosen) · contact@manuarhosen.com
+### Certificate checks
+![MTC example report](https://raw.githubusercontent.com/manuarhosen/mtc-value-checker/main/screenshot.png)
 
-<sub>Company documents and data are never published here.</sub>
+### Workbook and dashboard
+![Register sample](https://raw.githubusercontent.com/manuarhosen/heat-traceability-register/main/screenshot.png)
+
+### Pipe calculations · original interface
+![Pipe calculator example](https://raw.githubusercontent.com/manuarhosen/pipe-weight-hydro-calculator/main/screenshot.png)
+</details>
+
+## Management systems and audit practice
+
+In my documentation role I maintain inspection packs, link customer requirements to records and prepare evidence for review. In ISO training and case studies I practise audit planning, process interviews, evidence sampling, writing nonconformities and checking corrective actions. My technical references include EN 10204, ASTM A312, A554, A269 and A249.
+
+| Completed training and qualifications | Year |
+| --- | --- |
+| ISO 45001:2018 Lead Auditor training, CQI/IRCA-certified course | 2026 |
+| IOSH Managing Safely | 2026 |
+| HSI Adult First Aid, CPR & AED | 2026 |
+| API Spec Q1 Practitioner, 9th edition · API Lead Auditing | 2023 |
+
+## Professional development
+
+- **Current focus** — ISO 9001 quality management, ISO 14001 environmental management and ISO 19011 auditing guidance.
+- **Next project** — Connect audit plans to sampled evidence, findings and follow-up records using fictional cases.
+- **Longer term** — Build supervised audit experience and work towards integrated management systems auditing.
+
+I use AI to draft code and explore test cases. I verify outputs against known examples and keep acceptance decisions with the responsible reviewer. Public examples use demonstration data.
