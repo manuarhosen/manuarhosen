@@ -16,9 +16,10 @@ I brought **11+ years in logistics, export documentation and customer operations
 | [Pipe weight & hydro calculator](https://manuarhosen.github.io/pipe-weight-hydro-calculator/) · [Source](https://github.com/manuarhosen/pipe-weight-hydro-calculator) | Enter 60.3 mm OD, 3.91 mm wall and 7.93 g/cm³ density. Check the estimated mass of 5.493 kg/m, then change units. |
 | [Heat traceability register](https://manuarhosen.github.io/heat-traceability-register/) · [Source](https://github.com/manuarhosen/heat-traceability-register) · [Excel file](https://github.com/manuarhosen/heat-traceability-register/releases/latest) | Look up DEMO-H002 in the five-sheet Excel workbook and trace its supplier certificate to the finished lot. |
 | [MTC value checker](https://github.com/manuarhosen/mtc-value-checker) | Run four demonstration heats against 11 example properties. Two pass and two fail. Try a missing value to see which field needs review. |
+| [Audit desk](https://manuarhosen.github.io/iso-audit-management/) · [Source](https://github.com/manuarhosen/iso-audit-management) | Load the steel mill example and try to close finding F-001. The page stops you until cause, corrective action and proof are recorded. |
 
 <details>
-<summary>See sample screens from the three projects</summary>
+<summary>See sample screens from three of the projects</summary>
 
 ### Certificate checks
 ![MTC example report](https://raw.githubusercontent.com/manuarhosen/mtc-value-checker/main/screenshot.png)
@@ -44,7 +45,6 @@ In my documentation role I maintain inspection packs, link customer requirements
 ## Professional development
 
 - **Current focus** — ISO 9001 quality management, ISO 14001 environmental management and ISO 19011 auditing guidance.
-- **Next project** — Connect audit plans to sampled evidence, findings and follow-up records using fictional cases.
 - **Longer term** — Build supervised audit experience and work towards integrated management systems auditing.
 
 I use AI to draft code and explore test cases. I verify outputs against known examples and keep acceptance decisions with the responsible reviewer. Public examples use demonstration data.
